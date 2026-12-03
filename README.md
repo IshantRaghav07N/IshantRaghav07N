@@ -27,6 +27,6 @@
 ## Connect With Me
 - **LinkedIn:** [Ishant Raghav](https://www.linkedin.com/in/ishant-raghav-43154b424/)
 - **GitHub:** [IshantRaghav07N](https://github.com/IshantRaghav07N)
-- **College Email: 2601010199@krmu.edu.in
+- **College Email:** 2601010199@krmu.edu.in
 
 
